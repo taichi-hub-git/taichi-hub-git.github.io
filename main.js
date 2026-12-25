@@ -1,5 +1,4 @@
 (() => {
-  if (new URLSearchParams(location.search).has('clean')) document.documentElement.classList.add('clean');
 
   // 動画は、見えている間だけ流す。「視差効果を減らす」では最初の1枚のまま
   const still = matchMedia('(prefers-reduced-motion: reduce)');

@@ -21,9 +21,6 @@ a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
 .lead{font-size:clamp(19px,1.9vw,25px);font-weight:500;line-height:1.65}
 .by{font-size:14px;line-height:1.7}
 
-/* 確認の印。公開の前に、文と一緒に消す。?clean を付けると隠れる */
-.ck{font-style:normal;font-size:11px;font-weight:700;line-height:1;background:#fff27a;color:#3a3000;padding:3px 6px;border-radius:4px;margin:0 4px;vertical-align:2px;white-space:nowrap}
-.clean .ck{display:none}
 
 .bar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 var(--pad);background:var(--ground)}
 .brand{font-weight:700;text-decoration:none}
