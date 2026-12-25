@@ -4,273 +4,236 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>清水太智 | Portfolio</title>
-<meta name="description" content="立命館大学 情報理工学部の清水太智のポートフォリオ。相手の背景と目的まで汲み取ってから、形にする。">
+<meta name="description" content="「始められない」という自分の課題を、4つのiPhoneアプリで考えています。立命館大学 情報理工学部 清水太智のポートフォリオ。">
 <meta property="og:title" content="清水太智 | Portfolio">
-<meta property="og:description" content="相手の背景と目的まで汲み取ってから、形にする。立命館大学 情報理工学部 / 2028年卒">
+<meta property="og:description" content="「始められない」という自分の課題を、4つのiPhoneアプリで考えています。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://taichi-hub-git.github.io/">
-<meta property="og:image" content="https://taichi-hub-git.github.io/assets/dopadive.jpg">
+<meta property="og:image" content="https://taichi-hub-git.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f4e6b'/><text x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>TS</text></svg>">
+<meta name="theme-color" content="#f2f5f6">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b6478'/><circle cx='32' cy='32' r='17' fill='none' stroke='white' stroke-width='5'/><circle cx='32' cy='15' r='5' fill='%23ffc36b'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@500;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#f7f8fa; --surface:#ffffff; --text:#16202a; --muted:#5b6875; --line:#e3e7ec;
-  --accent:#1f6f9f; --accent-soft:#e6f1f8; --tag:#eef1f4;
-  --shadow:0 1px 2px rgba(16,24,40,.04),0 4px 16px rgba(16,24,40,.06);
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0f1419; --surface:#171e26; --text:#e6ebf0; --muted:#97a3af; --line:#26313c;
-    --accent:#6cb6e3; --accent-soft:#16283a; --tag:#1f2a35; --shadow:none;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0f1419; --surface:#171e26; --text:#e6ebf0; --muted:#97a3af; --line:#26313c;
-  --accent:#6cb6e3; --accent-soft:#16283a; --tag:#1f2a35; --shadow:none;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans JP",system-ui,-apple-system,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
-.brand{font-family:Inter,sans-serif;font-weight:700;color:var(--text);letter-spacing:.02em}
-nav a{color:var(--muted);font-size:14px;margin-left:20px}
-nav a:hover{color:var(--text);text-decoration:none}
-.hero{padding-top:88px;padding-bottom:64px}
-.hero .eyebrow{font-family:Inter,sans-serif;color:var(--accent);font-weight:700;font-size:14px;letter-spacing:.08em}
-.hero h1{font-size:clamp(32px,6vw,48px);line-height:1.25;margin:12px 0 4px}
-.hero .en{font-family:Inter,sans-serif;color:var(--muted);font-size:16px;margin:0 0 24px}
-.hero .lead{font-size:clamp(18px,2.6vw,22px);font-weight:500;margin:0 0 16px}
-.hero p{color:var(--muted);max-width:640px;margin:0 0 28px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:500;border:1px solid var(--line);color:var(--text);background:var(--surface)}
-.btn.primary{background:var(--text);color:var(--bg);border-color:var(--text)}
-.btn:hover{text-decoration:none;opacity:.88}
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font-size:14px;font-family:Inter,sans-serif;letter-spacing:.12em;color:var(--muted);margin:0 0 28px;text-transform:uppercase}
-h3{font-size:20px;margin:0 0 6px;line-height:1.4}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
-.feature img{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
-.feature .body{padding:28px}
-.meta{color:var(--muted);font-size:14px;margin:0 0 14px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0;list-style:none}
-.tags li{background:var(--tag);color:var(--muted);font-size:12px;padding:3px 10px;border-radius:999px}
-.points{margin:12px 0 0;padding-left:1.2em}
-.points li{margin:4px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-top:20px}
-.grid .card{padding:24px;display:flex;flex-direction:column}
-.grid .card p{margin:0;color:var(--muted);font-size:15px}
-.grid .card .links{margin-top:auto;padding-top:16px;font-size:14px}
-.badge{display:inline-block;font-size:12px;font-weight:500;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:999px;margin-bottom:10px}
-.timeline{list-style:none;margin:0;padding:0}
-.timeline li{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:18px 0;border-bottom:1px dashed var(--line)}
-.timeline li:last-child{border-bottom:0}
-.timeline .when{color:var(--muted);font-size:14px;padding-top:2px}
-.timeline h3{font-size:17px}
-.timeline p{margin:4px 0 0;color:var(--muted);font-size:15px}
-.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
-.skills .card{padding:22px}
-.skills h3{font-size:15px;margin-bottom:10px}
-.about p{max-width:720px}
-.values{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:24px}
-.values .card{padding:20px}
-.values strong{display:block;margin-bottom:4px}
-.values span{color:var(--muted);font-size:14px}
-footer{padding:40px 0 56px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
-.theme-toggle{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;width:32px;height:32px;margin-left:16px;cursor:pointer;font-size:14px}
-@media (max-width:640px){
-  nav a{margin-left:12px;font-size:13px}
-  nav a.hide-sm{display:none}
-  .hero{padding-top:56px;padding-bottom:40px}
-  .feature .body{padding:20px}
-  .timeline li{grid-template-columns:1fr;gap:2px}
-}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Murecho:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top">Taichi Shimizu</a>
-    <nav>
-      <a href="#works">Works</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills" class="hide-sm">Skills</a>
-      <a href="#about">About</a>
-      <button class="theme-toggle" id="themeToggle" aria-label="表示テーマを切り替える">◐</button>
-    </nav>
-  </div>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="bar">
+  <a class="brand" href="#top">清水 太智</a>
+  <nav aria-label="ページの中の移動">
+    <a href="#pond">Pond</a>
+    <a href="#more">ほかの3つ</a>
+    <a href="#past" class="wide">これまで</a>
+    <a href="#about">自分について</a>
+  </nav>
 </header>
 
-<main id="top">
-  <div class="wrap hero">
-    <div class="eyebrow">PORTFOLIO</div>
-    <h1>清水 太智</h1>
-    <p class="en">Taichi Shimizu — 立命館大学 情報理工学部 / 2028年卒</p>
-    <p class="lead">相手の背景と目的まで汲み取ってから、形にする。</p>
-    <p>ユーザーやチームの「なぜそう感じるのか」を掘り下げ、判断基準を言葉にしてからプロダクトに落とし込むことを大事にしています。フロントエンドとUX設計を中心に開発し、将来はプロダクトに責任を持つPM / PdMを目指しています。</p>
-    <div class="btns">
-      <a class="btn primary" href="#works">作品を見る</a>
-      <a class="btn" href="https://github.com/taichi-hub-git" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn" href="mailto:taichiyumi810@gmail.com">連絡する</a>
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <h1>「始められない」を、<br>4つのアプリで考える。</h1>
+    <p>立命館大学 情報理工学部の清水太智です（2028年卒）。やりたいことがあるのに、始められない。始めても、戻ってこられない。自分のいちばんの課題に、違う角度から4つのアプリを作っています。</p>
+  </div>
+  <ul class="four">
+    <li><a href="#pond">
+      <strong>Pond</strong><span>責めない、比べない。</span>
+      <span class="phone"><video src="assets/video/pond.mp4" poster="assets/video/pond.webp" muted loop playsinline preload="metadata" aria-label="Pondの画面。丸い窓の向こうの海で、金魚が泳いでこちらを見る"></video></span>
+    </a></li>
+    <li><a href="#delay">
+      <strong>満足遅延</strong><span>時間を、形にする。</span>
+      <span class="phone"><video src="assets/video/delay.mp4" poster="assets/video/delay.webp" muted loop playsinline preload="metadata" aria-label="満足遅延の画面。夕焼けの海で、しずくのキャラクターが41分ぶん育っている"></video></span>
+    </a></li>
+    <li><a href="#gym">
+      <strong>集中の筋トレ</strong><span>集中を、体で見せる。</span>
+      <span class="phone"><video src="assets/video/gym.mp4" poster="assets/video/gym.webp" muted loop playsinline preload="metadata" aria-label="集中の筋トレの画面。黄色い背景で、キャラクターがバーベルを持ってスクワットをする"></video></span>
+    </a></li>
+    <li><a href="#todo">
+      <strong>焦らせるToDo</strong><span>逆に、使えと急かす。</span>
+      <span class="phone"><video src="assets/video/todo.mp4" poster="assets/video/todo.webp" muted loop playsinline preload="metadata" aria-label="焦らせるToDoの画面。タスクの並びの中で、赤い風船の1行だけがふくらむ"></video></span>
+    </a></li>
+  </ul>
+</section>
+
+<section class="pond" id="pond" aria-labelledby="pond-h">
+  <div class="pond-head">
+    <h2 id="pond-h">Pond</h2>
+    <p class="lead">集中している間だけ、魚が海を潜る。作業した時間が、そのまま深さになるアプリです。</p>
+    <p>開発中 ・ 2人で開発 ・ 技育博に出展<i class="ck">確認1</i></p>
+  </div>
+
+  <div class="dive">
+    <div class="stage" aria-hidden="true">
+      <div class="depth"><b id="depth">0</b><small>m</small><span id="layer">水面</span></div>
+      <div class="phone">
+        <img src="assets/shots/pond-home.webp" alt="" width="640" height="1392" class="on">
+        <img src="assets/shots/pond-199.webp" alt="" width="640" height="1392">
+        <img src="assets/shots/pond-889.webp" alt="" width="640" height="1392">
+        <img src="assets/shots/pond-surface.webp" alt="" width="640" height="1392">
+      </div>
+    </div>
+
+    <div class="steps">
+      <article data-depth="0" data-layer="水面" data-bg="11,100,120">
+        <h3>続けるアプリを、<br>なぜやめてしまうのか。</h3>
+        <p>自分のいちばんの課題は、始められないことでした。習慣化のアプリを入れても、できなかった日が並ぶのを見ると、劣等感や罪悪感がわいて、アプリごと離れてしまいます。</p>
+        <p>だから、やる気を出させる前に、<strong>ネガティブな感情が生まれない仕組み</strong>から考えることにしました。</p>
+        <img class="inline" src="assets/shots/pond-home.webp" alt="Pondの最初の画面。丸い窓のふちで20分を選び、つまみをすべらせて潜る" width="640" height="1392" loading="lazy">
+      </article>
+      <article data-depth="199" data-layer="青い層" data-bg="9,56,118">
+        <h3>機能より先に、<br>使わない感情を決めた。</h3>
+        <p>守りたいコンセプトと、発表で目立ちたい気持ちがぶつかって、機能がなかなか決まりませんでした。そこで、毎回の感覚で決めるのをやめ、基準を言葉にしました。</p>
+        <blockquote>焦り、劣等感、競争心では、人を動かさない。</blockquote>
+        <p>この基準で、ランキング、いいね数、自由チャット、フォローを外しました。残したのは、作業した時間です。点数ではなく、1分を10mとして、潜る深さにしました。</p>
+        <img class="inline" src="assets/shots/pond-199.webp" alt="潜っている間の画面。深さ199mの青い海を、魚とクラゲが泳いでいる" width="640" height="1392" loading="lazy">
+      </article>
+      <article data-depth="889" data-layer="真っ暗な層" data-bg="4,13,28">
+        <h3>展示のあと、<br>一から作り直した。</h3>
+        <p>技育博では、UIとゲーム性が好評でした。一方で、ランキングを消しても、成果を投稿する限り、そこは比べ合う場所になると気づきました。</p>
+        <ol class="path">
+          <li>5人のコミュニティ</li>
+          <li>Webアプリ</li>
+          <li>学習や趣味を分け合うSNS。<span>技育博に出展</span></li>
+          <li>魚が育つ作業アプリ、Dopa Dive。<span>ごほうびで続けさせる、よくある作りになっていた</span></li>
+          <li>潜るだけのiPhoneアプリ、いまのPond</li>
+        </ol>
+        <img class="inline" src="assets/shots/pond-889.webp" alt="潜っている間の画面。深さ889mの暗い海で、光るクラゲが漂っている" width="640" height="1392" loading="lazy">
+      </article>
+      <article data-depth="0" data-layer="水面に着いた" data-bg="11,100,120">
+        <h3>機能がそろっても、<br>使いたくなるとは限らない。</h3>
+        <p>いちばんの学びです。足してきた改善案をいったん捨てて、「作業している間だけ魚が潜る」という一つの体験に絞りました。</p>
+        <p>時間が来ると、魚と一緒に水面へ着きます。出るのは、潜った時間と深さだけ。良い、悪いは言いません。</p>
+        <img class="inline" src="assets/shots/pond-surface.webp" alt="水面に着いた画面。10分、300mまで潜ったと出ている" width="640" height="1392" loading="lazy">
+      </article>
     </div>
   </div>
 
-  <section id="works">
-    <div class="wrap">
-      <h2>Works</h2>
-
-      <article class="card feature">
-        <img src="assets/dopadive.jpg" alt="Dopa Dive のアプリ画面。桟橋の水槽、潜る深さの選択、深海を泳ぐ魚、浮上後の図鑑登録画面" width="1600" height="900" loading="lazy">
-        <div class="body">
-          <span class="badge">メインプロダクト・2人チーム</span>
-          <h3>Dopa Dive（旧 Pond）</h3>
-          <p class="meta">心の余裕を生むことでモチベーションを上げる作業アプリ ／ 技育博 出展 → 技育展2026 エントリー</p>
-          <p>作業時間を決めると相棒の魚が深海へ潜り、潜った時間だけ魚が育つ作業アプリです。前身の学習記録SNS「Pond」で技育博に出展しました。そこでのフィードバックをもとに、コンセプトから作り直しています。</p>
-          <ul class="points">
-            <li><strong>ネガティブな感情を生まない設計</strong>：ランキング・連続記録・いいね数を置かない、という判断基準を先に言葉にし、それに合わない機能は外しました。</li>
-            <li><strong>量ではなく「形」が変わる成長</strong>：潜った時間と深さで、魚の体の細さや目の大きさが変わります。実際の魚の研究をもとにデフォルメしており、優劣が生まれません。</li>
-            <li><strong>役割</strong>：企画・UX設計・UIデザイン・フロントエンド実装、魚の3Dモデル（Blender）を担当（バックエンドは相方）。</li>
-          </ul>
-          <ul class="tags">
-            <li>PWA / Canvas</li><li>JavaScript</li><li>Blender</li><li>Expo / React Native</li><li>TypeScript</li><li>Hono (Bun)</li><li>PostgreSQL / Drizzle</li>
-          </ul>
-          <div class="btns" style="margin-top:20px"><a class="btn" href="https://github.com/taichi-hub-git/dopa-dive" target="_blank" rel="noopener">プロジェクト紹介（GitHub）→</a></div>
-        </div>
-      </article>
-
-      <div class="grid">
-        <article class="card">
-          <span class="badge">個人開発</span>
-          <h3>study_help</h3>
-          <p>講義PDFをアップロードすると、要約・クイズ・フラッシュカード・マインドマップを自動で作るテスト対策アプリ。フォルダ単位で複数のPDFを横断した出題もできます。データはすべてローカルに保存します。</p>
-          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Gemini API</li><li>SQLite</li><li>pdf.js</li></ul>
-          <div class="links"><a href="https://github.com/taichi-hub-git/study_help" target="_blank" rel="noopener">GitHub →</a></div>
-        </article>
-
-        <article class="card">
-          <span class="badge">インターンで制作</span>
-          <h3>Lenovo Config Checker</h3>
-          <p>サーバー構成の要件確認を効率化する、AIを活用した社内向け業務改善Webアプリ。長期インターンで現場の非効率に気づき、自分で企画して作りました。社員の方に実際に使ってもらい、「使いやすい」と評価をいただきました。</p>
-          <ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li><li>Gemini API</li></ul>
-          <div class="links"><a href="https://github.com/taichi-hub-git/Lenovo-Checker" target="_blank" rel="noopener">GitHub →</a></div>
-        </article>
-
-        <article class="card">
-          <span class="badge">ハッカソン・4人チーム</span>
-          <h3>CARAT</h3>
-          <p>AIの分身が、自分も知らない「B面」をSNSで代わりに表現するAIペルソナSNS。GDGoCのハッカソン（約1週間・4人チーム）で開発しました。企画とUIを具体化してチームの実装を効率化し、自動投稿機能と投稿生成のプロンプト設計も担当しました。</p>
-          <ul class="tags"><li>Flutter</li><li>Go</li><li>Firebase</li><li>Gemini API</li></ul>
-          <div class="links"><a href="https://github.com/taichi-hub-git/carat" target="_blank" rel="noopener">GitHub →</a></div>
-        </article>
-
-        <article class="card">
-          <span class="badge">個人開発</span>
-          <h3>past me</h3>
-          <p>自分の行動を記録し、1週間前の同じ曜日・同じ時刻の自分をアバターとして再生するアプリ。「昨日の自分」と並走することで、比較ではなく自分のペースで続けられる仕組みを目指しています。</p>
-          <ul class="tags"><li>Expo / React Native</li><li>Hono</li><li>Drizzle</li><li>PostgreSQL</li><li>Turborepo</li></ul>
-          <div class="links"><a href="https://github.com/taichi-hub-git/past-me" target="_blank" rel="noopener">GitHub →</a></div>
-        </article>
-      </div>
+  <div class="pond-more">
+    <figure>
+      <div class="phone"><img src="assets/shots/pond-dopa.webp" alt="ホームの海に、スマホの形をしたドパ魚が4匹ついてきている" width="640" height="1392" loading="lazy"></div>
+      <figcaption><h3>罰ではなく、戻るきっかけに</h3><p>選んだアプリを10分見るごとに、「ドパ魚」が1匹ついてきます。5分潜ると1匹離れます。魚は弱りません。どのアプリで来るかも、自分で決めます。</p></figcaption>
+    </figure>
+    <figure>
+      <div class="phone"><img src="assets/shots/pond-crew.webp" alt="6人の魚が、同じ窓の中で一緒に潜っている" width="640" height="1392" loading="lazy"></div>
+      <figcaption><h3>比べずに、たたえ合う</h3><p>同じ海に潜った人へ送れるのは、たたえることだけ。人とつながる仕組みはこれから作ります。写真の仲間は、見本です。</p></figcaption>
+    </figure>
+    <div class="role">
+      <h3>2人の担当</h3>
+      <dl>
+        <div><dt>自分</dt><dd>プロダクトとUXの設計、UI全6画面、フロントエンド</dd></div>
+        <div><dt>相方</dt><dd>バックエンドとインフラ</dd></div>
+        <div><dt>2人で</dt><dd>企画とコンセプト</dd></div>
+      </dl>
+      <p>いまのiPhone版はSwiftUIで、2026年11月から自分が作り直しています。<i class="ck">確認2</i>海はMetal、魚の3DモデルはBlenderです。実装はAIの力も借り、要件とUIは自分で考えています。</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="experience">
-    <div class="wrap">
-      <h2>Experience</h2>
-      <ul class="timeline">
-        <li>
-          <div class="when">2025年〜・約1年</div>
-          <div>
-            <h3>株式会社Simprovision（フルリモート）</h3>
-            <p>サーバーのインフラ構成の検討を担当。お客様側の技術担当・エンジニア・営業の方と会話しながら構成を考えました。最後の2か月で、AIを活用した業務改善Webアプリを企画・開発しました。</p>
-          </div>
-        </li>
-        <li>
-          <div class="when">2026年9月・2週間</div>
-          <div>
-            <h3>BEENOS株式会社（越境EC「Buyee」）</h3>
-            <p>検証用DBを本番と同じデータ量にするための要件定義を担当。「本番データである必要はなく、量があればよい」という目的に立ち返り、ストレージ上限・コスト・継続運用の制約を整理して、統計にもとづくダミーデータ生成を提案しました。</p>
-          </div>
-        </li>
-        <li>
-          <div class="when">2026年8月・2週間</div>
-          <div>
-            <h3>Sky株式会社</h3>
-            <p>与えられたペルソナにとって使いやすい翻訳エージェントを開発。Figma Make で作ったフロントエンドとバックエンドをつなぎ、最終日に成果を発表しました。</p>
-          </div>
-        </li>
-        <li>
-          <div class="when">2026年8月</div>
-          <div>
-            <h3>株式会社マイナビ（上流工程）</h3>
-            <p>SNS機能の追加を題材に、企画・要件定義・ベンダー折衝を体験。「要望の背景・目的まで考えて、根拠を持って提案する」をチームの目標にして、機能を上位3つに絞り込みました。</p>
-          </div>
-        </li>
-        <li>
-          <div class="when">1か月・6人チーム</div>
-          <div>
-            <h3>TECH-BASE</h3>
-            <p>6人チームのリーダーとして、PHP で掲示板サイトを開発しました。ポイント制のチーム対抗戦で<strong>優勝</strong>しました。</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </section>
+<div id="more">
 
-  <section id="skills">
-    <div class="wrap">
-      <h2>Skills</h2>
-      <div class="skills">
-        <div class="card">
-          <h3>Frontend</h3>
-          <ul class="tags"><li>TypeScript</li><li>React</li><li>Next.js</li><li>Expo / React Native</li><li>Tailwind CSS</li><li>Flutter</li></ul>
-        </div>
-        <div class="card">
-          <h3>Backend / Data</h3>
-          <ul class="tags"><li>Hono</li><li>Bun</li><li>PostgreSQL</li><li>Drizzle ORM</li><li>SQLite</li><li>PHP</li></ul>
-        </div>
-        <div class="card">
-          <h3>AI / Tools</h3>
-          <ul class="tags"><li>Gemini API</li><li>Claude Code</li><li>Figma</li><li>Blender</li><li>Git / GitHub</li><li>Docker</li></ul>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="room delay" id="delay" aria-labelledby="delay-h">
+  <div class="shots">
+    <div class="phone back"><img src="assets/shots/delay-result.webp" alt="見終わった画面。41分ぶん育ったと出て、やめどきがちょうどよかったかを聞いている" width="640" height="1392" loading="lazy"></div>
+    <div class="phone"><video src="assets/video/delay.mp4" poster="assets/video/delay.webp" muted loop playsinline preload="none" aria-label="しずくが「ごくごく。41分ぶんやで」と話しかける画面"></video></div>
+  </div>
+  <div class="words">
+    <h2 id="delay-h">満足遅延</h2>
+    <p class="lead">見ている時間が、しずくに育つ。</p>
+    <dl>
+      <div><dt>なぜ作ったか</dt><dd>すぐの楽しさを待って、先の見返りのために動く力を「満足遅延」といいます。研究で考えているテーマを、ふだんのスマホの中で試したいと思いました。<i class="ck">確認3</i></dd></div>
+      <div><dt>考えたこと</dt><dd>別のアプリを開いてもらうのではなく、動画やSNSの上に、小さな窓で重ねます。過ぎた時間を、しずくが飲んで育つ姿で見せます。「今何してんの？」とは聞いても、責める言い方はしません。やめるかどうかは、自分で決めます。</dd></div>
+      <div><dt>自分の担当</dt><dd>企画、要件、UI。実装はAIの力も借りています。<i class="ck">確認4</i></dd></div>
+    </dl>
+  </div>
+</section>
 
-  <section id="about" class="about">
-    <div class="wrap">
-      <h2>About</h2>
-      <p>立命館大学 情報理工学部 情報理工学科（システムアーキテクトコース）3回生。研究室では人間中心の情報システム設計を学んでいます。</p>
-      <p>AIコーディングツールを日常的に使っています。そのうえで、「実行はAIに任せても、採用するかどうかの判断は自分が握る」ことを決めています。出力を読んで正しさを問い返せるように、設計やアーキテクチャの基礎を学び続けています。</p>
-      <div class="values">
-        <div class="card"><strong>目的に立ち返る</strong><span>手段の議論で迷ったら、「そもそも何のためか」に戻って考える。</span></div>
-        <div class="card"><strong>判断基準を先に言葉にする</strong><span>意見が割れたときは、決め方から合意する。</span></div>
-        <div class="card"><strong>ユーザーの1日を想像する</strong><span>機能を足し引きする前に、使う人の感情まで確かめる。</span></div>
-      </div>
-    </div>
-  </section>
+<section class="room gym" id="gym" aria-labelledby="gym-h">
+  <div class="shots">
+    <div class="phone back"><img src="assets/shots/gym-snack.webp" alt="SNSを見ている間の画面。紫の背景で、キャラクターがスマホを片手にハンバーガーを食べている" width="640" height="1392" loading="lazy"></div>
+    <div class="phone"><video src="assets/video/gym.mp4" poster="assets/video/gym.webp" muted loop playsinline preload="none" aria-label="作業中の画面。キャラクターがスクワットを続ける"></video></div>
+  </div>
+  <div class="words">
+    <h2 id="gym-h">集中の筋トレ</h2>
+    <p class="lead">作業すると鍛える。SNSを見ると食べる。</p>
+    <dl>
+      <div><dt>なぜ作ったか</dt><dd>Pondの「いやな気持ちをなくす」は、本人の感じ方に頼るので、効いたかを確かめにくいと気づきました。筋トレのように、軽く始めて少しずつ伸ばす形なら、変化が見えます。</dd></div>
+      <div><dt>考えたこと</dt><dd>押すのは「作業開始」だけ。続けると体が締まり、SNSを見るとふっくらし、何もしないと筋肉が落ちます。数字を読まなくても、体を見れば今日の過ごし方が分かります。</dd></div>
+      <div><dt>自分の担当</dt><dd>企画、要件、UI。実装はAIの力も借りています。<i class="ck">確認4</i></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="room todo" id="todo" aria-labelledby="todo-h">
+  <div class="shots">
+    <div class="phone back"><img src="assets/shots/todo-done.webp" alt="使い切ったあとの画面。赤い風船が消え、「今日の分は終わりました」に済の印が押されている" width="640" height="1392" loading="lazy"></div>
+    <div class="phone"><video src="assets/video/todo.mp4" poster="assets/video/todo.webp" muted loop playsinline preload="none" aria-label="赤い風船の1行が、残り時間と一緒にふくらむ画面"></video></div>
+  </div>
+  <div class="words">
+    <h2 id="todo-h">焦らせるToDo</h2>
+    <p class="lead">「使うな」ではなく、「使ってください」。</p>
+    <dl>
+      <div><dt>なぜ作ったか</dt><dd>大事だけれど急がない仕事は、後回しになります。それなら、逃げ先のほうを重い義務にすれば、本題が気楽に見えるのではと考えました。<i class="ck">確認5</i></dd></div>
+      <div><dt>考えたこと</dt><dd>使いたくないアプリを選ぶと、先週の平均時間まで「使ってください」と赤い風船が迫ります。ほかは、期限とカレンダーのある、ふつうのToDoです。焦らせるのを1行だけにして、差を際立たせました。</dd></div>
+      <div><dt>自分の担当</dt><dd>企画、要件、UI。見た目は「ふくらむ」「燃える」「ガラスを割る」の3案を見比べて、「ふくらむ」に決めました。実装はAIの力も借りています。<i class="ck">確認4</i></dd></div>
+    </dl>
+  </div>
+</section>
+
+</div>
+
+<p class="note">4つともiPhone向けのSwiftUIアプリで、開発中です。このページの画面は、シミュレーターで撮りました。</p>
+
+<section class="past" id="past">
+  <h2>これまでに作ったもの</h2>
+  <ul class="rows">
+    <li>
+      <h3><a href="https://github.com/taichi-hub-git/Lenovo-Checker">Lenovo Config Checker</a></h3>
+      <p>サーバー構成の要件確認を、AIで助ける社内向けWebアプリ。長期インターンで現場の手間に気づき、自分で企画して作りました。社員の方に使ってもらい、「使いやすい」と言っていただきました。</p>
+      <p class="by">インターン<br>React、TypeScript、Gemini API</p>
+    </li>
+    <li>
+      <h3><a href="https://github.com/taichi-hub-git/carat">CARAT</a></h3>
+      <p>AIの分身が、自分も知らない「B面」をSNSで代わりに表現するアプリ。企画とUIを形にして、チームが作り始めやすくしました。自動投稿と、投稿を作るプロンプトも担当しました。</p>
+      <p class="by">ハッカソン、4人、約1週間<br>Flutter、Go、Firebase、Gemini API</p>
+    </li>
+    <li>
+      <h3><a href="https://github.com/taichi-hub-git/study_help">study_help</a></h3>
+      <p>講義のPDFから、要約、クイズ、フラッシュカード、マインドマップを作るテスト対策アプリ。複数のPDFをまたいだ出題もできます。</p>
+      <p class="by">個人開発<br>Next.js、TypeScript、SQLite、Gemini API</p>
+    </li>
+    <li>
+      <h3><a href="https://github.com/taichi-hub-git/past-me">past me</a></h3>
+      <p>1週間前の同じ曜日、同じ時刻の自分を、アバターで再生するアプリ。人とではなく、過去の自分と並んで進む形を考えました。</p>
+      <p class="by">個人開発<br>Expo、Hono、Drizzle、PostgreSQL</p>
+    </li>
+  </ul>
+
+  <h2>経験</h2>
+  <ul class="rows">
+    <li><h3>BEENOS株式会社</h3><p>越境EC「Buyee」の検証用データベースを、本番と同じ量にするための要件定義。「本番のデータである必要はなく、量があればよい」という目的に立ち返り、統計にもとづくダミーデータを提案しました。</p><p class="by">2026年9月<br>2週間</p></li>
+    <li><h3>Sky株式会社</h3><p>与えられたペルソナにとって使いやすい、翻訳エージェントを開発。最終日に成果を発表しました。</p><p class="by">2026年8月<br>2週間</p></li>
+    <li><h3>株式会社マイナビ</h3><p>SNS機能の追加を題材に、企画、要件定義、ベンダーとの折衝を体験。要望の背景まで考え、機能を上位3つに絞りました。</p><p class="by">2026年8月</p></li>
+    <li><h3>株式会社Simprovision</h3><p>サーバーのインフラ構成の検討を担当。最後の2か月で、上のLenovo Config Checkerを企画、開発しました。</p><p class="by">2025年から約1年<br>フルリモート</p></li>
+    <li><h3>TECH-BASE</h3><p>6人チームのリーダーとして、PHPで掲示板サイトを開発。ポイント制のチーム対抗で優勝しました。</p><p class="by">2026年<br>1か月</p></li>
+  </ul>
+</section>
+
+<section class="about" id="about">
+  <h2>相手の背景と目的まで<br>汲み取ってから、形にする。</h2>
+  <div>
+    <p>立命館大学 情報理工学部 情報理工学科の3回生です。「何を作るか」「どう届けるか」を考える側に立ちたくて、将来はプロダクトに責任を持つPM、PdMを目指しています。</p>
+    <p>AIは毎日使います。実行は任せても、採用するかどうかの判断は自分が握る、と決めています。</p>
+    <p class="by">使ってきたもの: SwiftUI、TypeScript、React、Next.js、Expo、Flutter、Hono、PostgreSQL、SQLite、PHP、Figma、Blender、Claude Code、GitHub</p>
+    <p class="links"><a class="btn" href="mailto:taichiyumi810@gmail.com">メールを送る</a><a class="text" href="https://github.com/taichi-hub-git">GitHubを見る</a></p>
+  </div>
+</section>
+
 </main>
 
-<footer>
-  <div class="wrap">© 2026 Taichi Shimizu ・ Osaka, Japan ・ <a href="mailto:taichiyumi810@gmail.com">taichiyumi810@gmail.com</a> ・ <a href="https://github.com/taichi-hub-git" target="_blank" rel="noopener">GitHub</a></div>
-</footer>
-
-<script>
-(function(){
-  var root=document.documentElement, key="theme";
-  try{var saved=localStorage.getItem(key); if(saved) root.setAttribute("data-theme",saved);}catch(e){}
-  document.getElementById("themeToggle").addEventListener("click",function(){
-    var cur=root.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
-    var next=cur==="dark"?"light":"dark"; root.setAttribute("data-theme",next);
-    try{localStorage.setItem(key,next);}catch(e){}
-  });
-})();
-</script>
+<footer>© 2026 Taichi Shimizu</footer>
+<script src="main.js"></script>
 </body>
 </html>
