@@ -135,3 +135,4 @@ footer{background:var(--sea);color:#d5e8ed;font-size:14px;padding:0 var(--pad) 3
   html{scroll-behavior:auto}
   *{transition:none!important}
 }
+.co{white-space:nowrap;display:inline-block}
