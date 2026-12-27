@@ -70,10 +70,12 @@ blockquote{font-size:clamp(20px,2vw,26px);font-weight:700;line-height:1.6;color:
 .path li:last-child::after{display:none}
 .path span{display:block;font-weight:400;font-size:15px;color:#b9cfe0}
 
-.pond-more{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:clamp(32px,5vw,72px);align-items:start;max-width:calc(var(--max) + 2*var(--pad));margin:auto;padding:clamp(64px,12vh,130px) var(--pad) clamp(88px,16vh,170px)}
+.pond-more{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(32px,5vw,72px);align-items:start;max-width:calc(var(--max) + 2*var(--pad));margin:auto;padding:clamp(64px,12vh,130px) var(--pad) clamp(88px,16vh,170px)}
 .pond-more figcaption h3{margin:28px 0 8px}
 .pond-more .phone{max-width:290px}
-.role{align-self:center}
+.role{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(32px,5vw,72px);margin-top:clamp(8px,3vh,32px)}
+.role h3{grid-column:1/-1}
+.role>p{margin-top:36px}
 .role dl{margin:20px 0 28px}
 .role dl div{padding:16px 0;border-top:1px solid rgba(255,255,255,.35)}
 .role dt{font-size:14px;color:var(--lamp)}
@@ -122,6 +124,8 @@ footer{background:var(--sea);color:#d5e8ed;font-size:14px;padding:0 var(--pad) 3
   .dive,.pond-more,.room,.about{grid-template-columns:minmax(0,1fr)}
   .steps article{min-height:0;padding:64px 0 0;max-width:none}
   .steps .inline{display:block;width:min(68%,280px);height:auto;margin:20px auto 0;border-radius:36px;border:5px solid #0b0f12}
+  .role{grid-column:auto;grid-template-columns:minmax(0,1fr)}
+  .role>p{margin-top:0}
   .pond-more .phone{width:min(68%,280px);margin:auto}
   .gym .shots{order:0}
   .rows li{grid-template-columns:1fr}
