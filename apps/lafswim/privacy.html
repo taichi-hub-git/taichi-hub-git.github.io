@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | ラフスイム</title>
+<meta name="description" content="iPhoneアプリ「ラフスイム（Lafswim）」のプライバシーポリシーです。">
+<link rel="stylesheet" href="../legal.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="ページ移動">
+    <a href="https://taichi-hub-git.github.io/">← 清水太智 Portfolio</a>
+    <div class="switch-links">
+      <a href="./support.html">サポート</a>
+    </div>
+  </nav>
+
+  <main>
+    <h1>プライバシーポリシー</h1>
+    <p class="meta">アプリ名：ラフスイム（Lafswim） ／ 最終更新日：2026年12月31日</p>
+
+    <p>清水太智（以下「開発者」）は、iPhone アプリ「ラフスイム（Lafswim）」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。</p>
+
+    <h2>1. 基本方針</h2>
+    <p>本アプリは、会員登録やメールアドレスなどの個人情報の登録を求めません。広告配信 SDK や行動追跡（トラッキング）ツールも組み込んでいません。集中記録などの基本データは、原則として利用者の端末内にのみ保存されます。</p>
+
+    <h2>2. 端末内で扱うデータ</h2>
+    <ul>
+      <li><strong>集中記録・設定</strong>：潜った時間、深さ、選んだ魚、設定内容はお使いの iPhone 内に保存されます。</li>
+      <li><strong>スクリーンタイム（Family Controls）</strong>：任意で設定した場合のみ、選択したアプリへの集中保護シールドおよび利用時間の目安表示のために Apple の Family Controls / ManagedSettings / DeviceActivity を端末内で使用します。選択されたアプリのトークンや個別利用履歴は、開発者および外部サーバーへ一切送信されません。</li>
+    </ul>
+
+    <h2>3. 共有機能（チーム・海・掲示板）での通信</h2>
+    <p>本アプリの共有機能（チームで潜る、海を見渡す、掲示板）を利用する場合に限り、以下の最小限のデータを Cloudflare Workers（暗号化された HTTPS / WebSocket 通信）へ送信します。</p>
+    <ul>
+      <li>端末で自動生成された匿名の認証トークンから作る一方向ハッシュID（元のトークンや個人情報は送信しません）</li>
+      <li>選択した魚の種類、潜り始めた時刻、予定時間</li>
+      <li>チーム・プライベート掲示板を利用する場合のみ、利用者が任意で入力したニックネーム（最大12文字。公開の「海」や公開掲示板には送信・表示されません）</li>
+    </ul>
+    <p>「海を見渡す」に自分の魚を表示するかどうかは、利用者がいつでも設定から切り替えられます。合言葉の総当たり防止などの目的で一時的に接続元IPアドレスをメモリ上で数えることがありますが、永続保存はしません。</p>
+
+    <h2>4. 第三者提供・広告・解析</h2>
+    <p>法令に基づく場合を除き、取得したデータを第三者へ販売・提供しません。広告ネットワークおよび第三者解析ツールは使用していません。</p>
+
+    <h2>5. データの削除・変更</h2>
+    <p>端末内の記録は、アプリ内の設定または本アプリの削除により消去できます。共有機能のデータは、浮上時または一定時間の経過後に自動的に削除されます。</p>
+
+    <h2>6. ポリシーの変更</h2>
+    <p>機能追加（将来的な広告・課金導入を含む）や法令変更に伴い、本ポリシーを更新する場合は本ページで公表します。</p>
+
+    <h2>7. お問い合わせ</h2>
+    <p>本ポリシーに関するお問い合わせは、以下までご連絡ください。<br>
+    開発者：清水太智（Taichi Shimizu）<br>
+    メール：<a href="mailto:taichiyumi810@gmail.com">taichiyumi810@gmail.com</a></p>
+
+    <section class="en" lang="en">
+      <h2>English Summary</h2>
+      <p><strong>Lafswim</strong> does not require account registration, ads, or third-party tracking. Focus logs and settings stay on your iPhone.</p>
+      <ul>
+        <li><strong>Screen Time (Family Controls)</strong>: Used strictly on-device when enabled by the user. App tokens and usage data are never transmitted to any server.</li>
+        <li><strong>Optional Sharing Features (Team / Ocean / Board)</strong>: When used, only an anonymous hashed device ID, selected fish type, dive start/planned time, and (for private teams/boards only) an optional nickname are sent over encrypted HTTPS/WebSocket to Cloudflare Workers. Public ocean views never expose nicknames. Temporary IP rate-limiting counts are kept in memory only and not stored persistently.</li>
+        <li><strong>Contact</strong>: Taichi Shimizu (<a href="mailto:taichiyumi810@gmail.com">taichiyumi810@gmail.com</a>)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© 2026 Taichi Shimizu</footer>
+</div>
+</body>
+</html>
